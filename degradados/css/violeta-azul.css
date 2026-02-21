@@ -1,0 +1,19 @@
+body{
+    background: #8C366C;
+    background: linear-gradient(90deg, rgba(140, 54, 108, 1) 0%, rgba(111, 100, 231, 1) 100%);
+    width: 100%;
+    margin: 0px;
+}
+li{
+    list-style: none;
+    display: inline;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+button{
+    background-color: aliceblue;
+    border-color: aliceblue;
+}
